@@ -2,8 +2,8 @@
 
 # Hi, I'm 郑云升 (Ethan Zheng) 👋
 
-**东北大学计算机科学与技术大二学生 · 用扎实的基础写出真正好用的工具**  
-**Computer Science Sophomore at Northeastern University · Building practical tools with clean fundamentals**
+**东北大学计算机科学与技术大二学生 · 用 AI 把奇思妙想快速变成现实**  
+**Computer Science Sophomore at Northeastern University · Turning sparks of ideas into reality with AI**
 
 [![GitHub](https://img.shields.io/badge/GitHub-V--Ethan--Zheng-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/V-Ethan-Zheng)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zys_1than@163.com)
